@@ -1,0 +1,13 @@
+title: digital-transcriptions-of-spiritual-texts
+description: A collection of spiritual texts transcribed into digital format. 
+url: "https://absoluteillumination-paropaya.github.io"
+baseurl: "/public-document-library"
+
+theme: minima
+
+markdown: kramdown
+
+permalink: /documents/:title/
+
+plugins:
+  - jekyll-sitemap
