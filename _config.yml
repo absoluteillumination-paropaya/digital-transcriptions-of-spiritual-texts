@@ -11,3 +11,9 @@ permalink: /documents/:title/
 
 plugins:
   - jekyll-sitemap
+
+
+collections:
+  documents:
+    output: true
+    permalink: /documents/:name/
